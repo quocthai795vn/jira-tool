@@ -33,6 +33,19 @@ OPENAI_API_KEY=your-openai-api-key
 
 ## Usage
 
+### Web UI (Gradio)
+
+```bash
+python app.py
+```
+
+Open http://localhost:7860 in your browser to:
+1. Enter a Jira ticket ID or URL
+2. Get a developer-focused summary
+3. Chat interactively about the ticket
+
+### CLI
+
 ```bash
 # Default mode - Get a concise developer summary
 python jira_explain.py SO-60034
@@ -73,6 +86,7 @@ Type `exit` or `q` to quit chat mode.
 
 ```
 jira-tool/
+├── app.py               # Gradio web UI
 ├── jira_explain.py      # CLI entry point
 ├── requirements.txt     # Python dependencies
 ├── .env                 # Environment variables (not in git)
